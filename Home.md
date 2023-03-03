@@ -5,4 +5,3 @@ Lectura de archivos de movimientos bancarios según las especificaciones de la A
 
 ```
 
-`
